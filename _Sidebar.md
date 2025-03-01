@@ -1,8 +1,8 @@
 <h1> 문서 </h1>
    <ul>
-       <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 기획서  </a> </li>
+       <li><a href="https://github.com/f-lab-edu/travel-tracker/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C"> 기획서  </a> </li>
    </ul>
-----
+
 <h1> Test1 </h1>
     <ul>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test">  테스트1</a> </li>
